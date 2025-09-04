@@ -1,0 +1,5 @@
+dac_project_i 1.txt
+temp.txt
+data/*
+fpga_weights/*
+test_images/*
