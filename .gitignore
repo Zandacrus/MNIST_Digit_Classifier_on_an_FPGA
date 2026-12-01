@@ -1,5 +1,34 @@
-dac_project_i 1.txt
-temp.txt
-data/*
-fpga_weights/*
-test_images/*
+# Build outputs (recreate with vivado/create_project.tcl)
+build/
+*.bit
+*.dcp
+*.rpt
+*.wdb
+
+# Vivado / xsim scratch
+.Xil/
+*.jou
+*.log
+*.str
+*.pb
+*.wcfg
+xsim.dir/
+webtalk*
+usage_statistics_webtalk.*
+vivado_pid*.zip
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.gen/
+
+# MNIST download and training artefacts (recreate with model/model_and_data.ipynb)
+data/
+weights/*.npy
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/

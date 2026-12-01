@@ -1,0 +1,329 @@
+Found 20 test images
+==================================================
+
+Testing: digit_0_sample_0.mif
+Expected digit: 0
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 48
+Result: 0 - CORRECT
+
+Testing: digit_0_sample_1.mif
+Expected digit: 0
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 48
+Result: 0 - CORRECT
+
+Testing: digit_1_sample_0.mif
+Expected digit: 1
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 49
+Result: 1 - CORRECT
+
+Testing: digit_1_sample_1.mif
+Expected digit: 1
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 49
+Result: 1 - CORRECT
+
+Testing: digit_2_sample_0.mif
+Expected digit: 2
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 50
+Result: 2 - CORRECT
+
+Testing: digit_2_sample_1.mif
+Expected digit: 2
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 50
+Result: 2 - CORRECT
+
+Testing: digit_3_sample_0.mif
+Expected digit: 3
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 51
+Result: 3 - CORRECT
+
+Testing: digit_3_sample_1.mif
+Expected digit: 3
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 51
+Result: 3 - CORRECT
+
+Testing: digit_4_sample_0.mif
+Expected digit: 4
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 52
+Result: 4 - CORRECT
+
+Testing: digit_4_sample_1.mif
+Expected digit: 4
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 52
+Result: 4 - CORRECT
+
+Testing: digit_5_sample_0.mif
+Expected digit: 5
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 54
+Result: 6 - INCORRECT
+
+Testing: digit_5_sample_1.mif
+Expected digit: 5
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 53
+Result: 5 - CORRECT
+
+Testing: digit_6_sample_0.mif
+Expected digit: 6
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 54
+Result: 6 - CORRECT
+
+Testing: digit_6_sample_1.mif
+Expected digit: 6
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 54
+Result: 6 - CORRECT
+
+Testing: digit_7_sample_0.mif
+Expected digit: 7
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 55
+Result: 7 - CORRECT
+
+Testing: digit_7_sample_1.mif
+Expected digit: 7
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 55
+Result: 7 - CORRECT
+
+Testing: digit_8_sample_0.mif
+Expected digit: 8
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 56
+Result: 8 - CORRECT
+
+Testing: digit_8_sample_1.mif
+Expected digit: 8
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 56
+Result: 8 - CORRECT
+
+Testing: digit_9_sample_0.mif
+Expected digit: 9
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 57
+Result: 9 - CORRECT
+
+Testing: digit_9_sample_1.mif
+Expected digit: 9
+Connected to COM9 at 115200 baud
+Sending 784 pixels...
+Sent 100/784 pixels
+Sent 200/784 pixels
+Sent 300/784 pixels
+Sent 400/784 pixels
+Sent 500/784 pixels
+Sent 600/784 pixels
+Sent 700/784 pixels
+All pixels sent! Waiting for classification result...
+FPGA Classification Result: 57
+Result: 9 - CORRECT
+
+==================================================
+SUMMARY
+==================================================
+Accuracy: 19/20 (95.0%)
+
+Detailed Results:
+CORRECT digit_0_sample_0.mif: Expected 0, Got 0
+CORRECT digit_0_sample_1.mif: Expected 0, Got 0
+CORRECT digit_1_sample_0.mif: Expected 1, Got 1
+CORRECT digit_1_sample_1.mif: Expected 1, Got 1
+CORRECT digit_2_sample_0.mif: Expected 2, Got 2
+CORRECT digit_2_sample_1.mif: Expected 2, Got 2
+CORRECT digit_3_sample_0.mif: Expected 3, Got 3
+CORRECT digit_3_sample_1.mif: Expected 3, Got 3
+CORRECT digit_4_sample_0.mif: Expected 4, Got 4
+CORRECT digit_4_sample_1.mif: Expected 4, Got 4
+INCORRECT digit_5_sample_0.mif: Expected 5, Got 6
+CORRECT digit_5_sample_1.mif: Expected 5, Got 5
+CORRECT digit_6_sample_0.mif: Expected 6, Got 6
+CORRECT digit_6_sample_1.mif: Expected 6, Got 6
+CORRECT digit_7_sample_0.mif: Expected 7, Got 7
+CORRECT digit_7_sample_1.mif: Expected 7, Got 7
+CORRECT digit_8_sample_0.mif: Expected 8, Got 8
+CORRECT digit_8_sample_1.mif: Expected 8, Got 8
+CORRECT digit_9_sample_0.mif: Expected 9, Got 9
+CORRECT digit_9_sample_1.mif: Expected 9, Got 9

@@ -1,0 +1,10 @@
+# model/model_and_data.ipynb (training, quantisation, export)
+torch
+torchvision
+numpy
+jupyter
+
+# host/*.py (talking to the board over UART)
+pyserial
+
+# model/reference_inference.py needs only the Python standard library.
